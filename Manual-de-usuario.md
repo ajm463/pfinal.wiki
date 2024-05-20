@@ -8,7 +8,6 @@ Bienvenido al Manual de Usuario de nuestra Plataforma de Pilates en línea. Este
 2. **Navegación:** Explora las diferentes secciones de la plataforma y familiarízate con su diseño y funcionalidades.
 3. **Reserva de Clases:** Descubre cómo reservar tus clases de Pilates de forma fácil y rápida.
 4. **Seguimiento de Progreso:** Aprende cómo realizar un seguimiento de tu progreso y registro de clases asistidas.
-5. **Gestión de Cuenta:** Obtén información sobre cómo gestionar tu perfil, cambiar la configuración y realizar otras acciones relacionadas con tu cuenta.
 
 ### Cómo Utilizar Este Manual
 Este manual está organizado de manera que puedas encontrar fácilmente la información que necesitas. Utiliza la tabla de contenido para navegar por las secciones relevantes y encuentra respuestas a tus preguntas rápidamente.
