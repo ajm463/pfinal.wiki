@@ -4,5 +4,4 @@
 
 ¡Explora nuestra documentación para comenzar tu viaje hacia una vida más saludable y en forma con Pilates!
 
-[Acceder a la documentación](#)
 
