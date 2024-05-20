@@ -12,9 +12,10 @@ Bienvenido al Manual de Usuario de nuestra Plataforma de Pilates en línea. Este
 ### Cómo Utilizar Este Manual
 Este manual está organizado de manera que puedas encontrar fácilmente la información que necesitas. Utiliza la tabla de contenido para navegar por las secciones relevantes y encuentra respuestas a tus preguntas rápidamente.
 
+[Documentación Spring Pilates.pdf](https://github.com/ajm463/pfinal/files/15380425/Documentacion.Spring.Pilates.pdf)
+
+
 ### Contacto y Soporte
 Si tienes alguna pregunta o necesitas ayuda adicional, no dudes en ponerte en contacto con nuestro equipo de soporte técnico. Estamos aquí para ayudarte en cada paso del camino.
 
 ¡Esperamos que disfrutes de tu experiencia en nuestra plataforma de Pilates y que este manual te ayude a sacar el máximo provecho de ella!
-
-[Documentación Spring Pilates.pdf](https://github.com/ajm463/pfinal/files/15380425/Documentacion.Spring.Pilates.pdf)
