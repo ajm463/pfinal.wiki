@@ -17,4 +17,4 @@ Si tienes alguna pregunta o necesitas ayuda adicional, no dudes en ponerte en co
 
 ¡Esperamos que disfrutes de tu experiencia en nuestra plataforma de Pilates y que este manual te ayude a sacar el máximo provecho de ella!
 
-[Descargar Manual de Usuario](#)
+[Documentación Spring Pilates.pdf](https://github.com/ajm463/pfinal/files/15380425/Documentacion.Spring.Pilates.pdf)
