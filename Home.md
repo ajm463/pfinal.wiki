@@ -1,4 +1,4 @@
-### Documentación de nuestro proyecto Spring Pilates
+### Nuestro proyecto Spring Pilates
 
 ¡Bienvenido a la documentación oficial de nuestra plataforma de Pilates en línea! Aquí encontrarás toda la información necesaria para comprender y utilizar nuestra aplicación web. Desde cómo registrarte y reservar clases hasta detalles sobre la arquitectura del sistema y cómo contribuir al proyecto.
 
